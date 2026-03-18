@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IA local con llama.cpp</title>
+  <link rel="stylesheet" href="/static/css/app.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div>
+        <h1>IA local con llama.cpp</h1>
+        <p>Proyecto único con tres modos: chat simple, RAG y agente SQL.</p>
+      </div>
+      <div class="mode-panel">
+        <label for="mode-select">Modo de trabajo</label>
+        <select id="mode-select">
+          <option value="chat">Chat simple</option>
+          <option value="rag">RAG</option>
+          <option value="agentia">Agente SQL</option>
+        </select>
+        <p id="mode-description" class="mode-description"></p>
+      </div>
+    </header>
+
+    <section id="messages" class="messages"></section>
+
+    <form id="chat-form" class="composer">
+      <textarea id="message-input" placeholder="Escribe tu pregunta..." rows="4"></textarea>
+      <div class="composer-actions">
+        <button type="submit">Enviar</button>
+        <button type="button" id="clear-chat" class="secondary">Limpiar conversación</button>
+      </div>
+    </form>
+  </main>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

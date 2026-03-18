@@ -1,0 +1,127 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  margin: 0;
+  color: #1f2937;
+}
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+header h1 {
+  margin-bottom: 8px;
+}
+.mode-panel {
+  min-width: 280px;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+.mode-panel label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.mode-panel select {
+  width: 100%;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 15px;
+  background: #fff;
+}
+.mode-description {
+  margin: 10px 0 0;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.messages {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  min-height: 420px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  margin-bottom: 16px;
+  overflow-y: auto;
+}
+.message {
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  line-height: 1.5;
+}
+.message-content {
+  white-space: normal;
+}
+.user {
+  background: #e0f2fe;
+}
+.assistant {
+  background: #eef2ff;
+}
+.mode-badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #4338ca;
+  background: #e0e7ff;
+  border-radius: 999px;
+  padding: 4px 8px;
+  margin-bottom: 8px;
+}
+.composer {
+  display: grid;
+  gap: 12px;
+}
+.composer-actions {
+  display: flex;
+  gap: 12px;
+}
+textarea {
+  width: 100%;
+  resize: vertical;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  padding: 12px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+button {
+  width: 140px;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background: #1d4ed8;
+}
+button.secondary {
+  background: #64748b;
+}
+button.secondary:hover {
+  background: #475569;
+}
+@media (max-width: 820px) {
+  .hero {
+    flex-direction: column;
+  }
+  .mode-panel {
+    min-width: auto;
+    width: 100%;
+  }
+}

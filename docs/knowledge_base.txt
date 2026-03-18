@@ -1,0 +1,5 @@
+La empresa Lostsys ofrece servicios y productos para informática corporativa como software de gestión, CRM, ERP, portales corporativos, eCommerce, formación y DevOps.
+En Lostsys ayudamos a digitalizar empresas mediante desarrollo de aplicaciones corporativas.
+En Lostsys impartimos formación en desarrollo, datos, inteligencia artificial y DevOps.
+En Lostsys desarrollamos tiendas online y soluciones eCommerce para venta internacional.
+En Lostsys podemos mejorar procesos de integración y despliegue continuo con servicios de DevOps.
